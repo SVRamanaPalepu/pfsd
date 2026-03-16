@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Form Example</title>
+</head>
+
+<body>
+
+<div id="main">
+<form onsubmit="handleSubmit()">
+<input type="number" id="userInput" placeholder="Enter number">
+<button type="submit">Search</button>
+</form>
+</div>
+
+<div id="output"></div>
+
+<script>
+
+
+const handleSubmit = (e) => {
+
+const userInput = document.getElementById("userInput").value;
+
+const output = document.getElementById("output");
+
+e.preventDefault();
+
+
+
+const p = document.createElement("p");
+
+p.setAttribute("class","result");
+
+p.innerHTML = +userInput;
+
+output.appendChild(p);
+
+}
+
+</script>
+
+</body>
+</html>

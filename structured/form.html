@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="joinform">
+        <label>name (must fil)</label>
+        <input type="text" placeholder="enter name" id="nameInput" required minlength="3"><br><br>
+
+        <label>email (must fil)</label>
+        <input type="email " placeholder="enter email" id="emailInput" required><br><br>
+
+        <label>Age(must be number)</label>
+        <input type="number" placeholder="enter age" id="ageInput" min="12" max="120" required><br><br>
+
+
+        <button type="submit">join</button>
+        </form>
+
+        <div id="output"></div>
+
+
+        <script>
+            const joinform=document.getElementById("joinform").addEventListener("submit",function(e){
+
+             e.preventDefault();
+
+                const name=document.getElementById("nameInput"). value;
+                const email=document.getElementById("emailInput"). value;
+                const age=document.getElementById("ageInput"). value;
+
+                document.getElementById("output").innerHTML=`
+                name:${name}
+
+                email:${email}
+
+                age:${age}
+                
+
+
+                `;
+
+
+
+                
+            });
+                
+            
+
+
+        </script>
+
+
+        
+
+    </form>
+</body>
+</html>

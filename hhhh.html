@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jarvis Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<div id="boot-screen">
+  <div class="boot-logo">STARK INDUSTRIES · SYSTEM BOOT</div>
+  <div class="boot-title">S V RAMANA</div>
+  <div class="boot-sub">FULL STACK DEVELOPER</div>
+  <div class="boot-checks" id="boot-checks"></div>
+
+  <div class="boot-bar-wrap">
+    <div class="boot-bar-label">
+      <span>INITIALIZING PORTFOLIO INTERFACE</span>
+      <span id="boot-pct">0%</span>
+    </div>
+
+    <div class="boot-bar">
+      <div class="boot-bar-fill"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Cursor -->
+<div id="cursor"></div>
+<div id="cursor-dot"></div>
+
+<!-- Particle Canvas -->
+<canvas id="particle-canvas"></canvas>
+
+<!-- NAV -->
+<nav id="main-nav">
+  <div class="nav-logo">JARVIS</div>
+
+  <ul class="nav-links">
+    <li><a href="#home">HOME</a></li>
+    <li><a href="#about">ABOUT</a></li>
+    <li><a href="#skills">SKILLS</a></li>
+    <li><a href="#projects">PROJECTS</a></li>
+    <li><a href="#contact">CONTACT</a></li>
+  </ul>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+
+<div class="hero-inner">
+
+<div class="arc-reactor">
+<div class="arc-ring arc-ring-1"></div>
+<div class="arc-ring arc-ring-2"></div>
+<div class="arc-ring arc-ring-3"></div>
+<div class="arc-ring arc-ring-4"></div>
+<div class="arc-core"></div>
+</div>
+
+<div class="hero-name">
+S V <span>RAMANA</span>
+</div>
+
+<div class="hero-tagline">
+<span id="typed-text"></span>
+<span class="cursor-blink">|</span>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About</h2>
+<p>I build futuristic web interfaces and AI powered applications.</p>
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="skill-bar">
+<div class="skill-fill" data-pct="95"></div>
+</div>
+
+<div class="skill-bar">
+<div class="skill-fill" data-pct="90"></div>
+</div>
+
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="project-card">AI Dashboard</div>
+<div class="project-card">E-commerce Platform</div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact">
+
+<input type="text" id="f-name" placeholder="Name">
+<input type="email" id="f-email" placeholder="Email">
+<textarea id="f-msg"></textarea>
+
+<button onclick="submitForm()">Send</button>
+
+</section>
+
+
+<!-- JS FILE -->
+<script src="script.js"></script>
+
+</body>
+</html>
